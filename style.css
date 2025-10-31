@@ -1,0 +1,248 @@
+/* 🌐 GLOBAL STYLES */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, "Poppins", "Segoe UI", sans-serif;
+}
+
+/* NAVBAR */
+.nav-bar {
+  background-color: #000;
+  color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 10px 0;
+}
+
+.nav-bar ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  gap: 25px;
+}
+
+.nav-bar ul li {
+  font-size: 14px;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.nav-bar ul li:hover {
+  color: #2997ff;
+}
+
+/* 🖼 HERO SECTIONS */
+.b1,
+.b2,
+.b3 {
+  height: 90vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  text-align: center;
+  padding-top: 100px;
+}
+
+.b1 {
+  background-image: url(./images/hero_iphone14pro__e5xbgo5ffhg2_medium.jpg);
+}
+
+.b2 {
+  background-image: url(./images/hero_iphone14__fjmsqstr1ceq_medium.jpg);
+}
+
+.b3 {
+  background-image: url(./images/hero_apple_watch_series_8__bjc1ok5mkjua_medium.jpg);
+}
+
+.txt {
+  color: #fff;
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.txt2 {
+  color: #fff;
+  font-size: 1.5rem;
+  margin-top: 10px;
+}
+
+.txt3 {
+  color: #2997ff;
+  font-size: 1.25rem;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+/* 🪄 FLEX SECTIONS (PROMO) */
+.b5,
+.b6 {
+  display: flex;
+  flex-wrap: wrap;
+  width: 100%;
+  height: auto;
+}
+
+.img1,
+.img2,
+.img3,
+.img4 {
+  flex: 1 1 50%;
+  min-height: 400px;
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.img1 {
+  background-image: url(./images/promo_apple_watch_ultra__gnsqulvdc4a6_large.jpg);
+}
+
+.img2 {
+  background-image: url(./images/promo__sw58lbodkmqq_large.jpg);
+}
+
+.img3 {
+  background-image: url(./images/promo_airpods_pro_avail__gaxggskofx6y_medium.jpg);
+}
+
+.img4 {
+  background-image: url(./images/tile__cauwwcyyn9hy_medium.jpg);
+}
+
+.txt9,
+.txt10,
+.txt11,
+.txt12,
+.txt13,
+.txt14 {
+  font-size: 1.5rem;
+  color: #fff;
+  margin-top: 20px;
+}
+
+.txt10,
+.txt12,
+.txt13 {
+  color: #000;
+}
+
+/* 🧾 FOOTER */
+.footer {
+  background-color: #f5f5f7;
+  color: #6e6e73;
+  padding: 40px 20px;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin-top: 40px;
+  gap: 40px;
+}
+
+.list ul {
+  list-style: none;
+  min-width: 150px;
+}
+
+.heading {
+  font-weight: 600;
+  color: #1d1d1f;
+  margin-bottom: 10px;
+}
+
+.list li {
+  margin-bottom: 8px;
+  transition: color 0.3s;
+}
+
+.list li:hover {
+  color: #2997ff;
+}
+
+/* 📱 MEDIA QUERIES */
+@media (max-width: 1024px) {
+  .txt {
+    font-size: 3rem;
+  }
+
+  .txt2 {
+    font-size: 1.2rem;
+  }
+
+  .b1,
+  .b2,
+  .b3 {
+    height: 75vh;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-bar ul {
+    gap: 15px;
+    font-size: 12px;
+  }
+
+  .b5,
+  .b6 {
+    flex-direction: column;
+  }
+
+  .img1,
+  .img2,
+  .img3,
+  .img4 {
+    flex: 1 1 100%;
+  }
+
+  .txt {
+    font-size: 2.5rem;
+  }
+
+  .txt2 {
+    font-size: 1rem;
+  }
+
+  .footer {
+    font-size: 0.8rem;
+    padding: 20px;
+  }
+
+  .list {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+@media (max-width: 480px) {
+  .nav-bar ul {
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .txt {
+    font-size: 2rem;
+  }
+
+  .txt2 {
+    font-size: 0.9rem;
+  }
+
+  .txt3 {
+    font-size: 1rem;
+  }
+
+  .footer {
+    font-size: 0.75rem;
+  }
+}
